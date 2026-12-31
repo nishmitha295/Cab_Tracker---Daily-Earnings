@@ -1,5 +1,4 @@
-# 🚕 Cab Tracker — Daily Earnings
-
+# Expense Tracker PWA
 A mobile-first PWA for cab drivers to track daily income, expenses, and profit in minutes.
 
 ## Features
